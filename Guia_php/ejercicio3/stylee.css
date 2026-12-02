@@ -1,0 +1,108 @@
+
+/* ESTILOS GENERALES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #F3EFF8, #E9DDF5);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    color: #3D3448;
+}
+
+/* TITULO */
+h2 {
+    color: #503477;
+    font-size: 30px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* FORMULARIO */
+form {
+    background: #FFFFFF;
+    width: 100%;
+    max-width: 500px;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(80, 52, 119, 0.12);
+    border: 1px solid #E9DDF5;
+}
+
+/* ETIQUETAS */
+label {
+    display: inline-block;
+    color: #503477;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* CAMPOS */
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="date"] {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #D8CBE7;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    font-family: inherit;
+    color: #3D3448;
+    background: #FCFAFE;
+    transition: 0.3s;
+}
+
+/* EFECTO AL SELECCIONAR */
+input:focus {
+    border-color: #7451A6;
+    box-shadow: 0 0 0 3px rgba(116, 81, 166, 0.13);
+    background: #FFFFFF;
+}
+
+/* BOTON */
+input[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #7451A6, #503477);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+/* EFECTO DEL BOTON */
+input[type="submit"]:hover {
+    background: linear-gradient(135deg, #503477, #392454);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(80, 52, 119, 0.25);
+}
+
+/* ADAPTACION A CELULARES */
+@media (max-width: 500px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    form {
+        padding: 25px 20px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+}

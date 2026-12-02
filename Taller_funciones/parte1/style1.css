@@ -1,0 +1,87 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #F5F1FA;
+    color: #35313D;
+    padding: 35px 20px;
+}
+
+.contenedor {
+    max-width: 1050px;
+    margin: auto;
+}
+
+.encabezado {
+    background: linear-gradient(135deg, #7655A5, #A58ACB);
+    color: white;
+    padding: 45px 30px;
+    border-radius: 20px;
+    text-align: center;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 20px #7655A533;
+}
+
+.encabezado h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.encabezado p {
+    font-size: 16px;
+    opacity: .9;
+}
+
+.parte {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px #7655A51A;
+}
+
+.parte h2 {
+    color: #7655A5;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.ejercicio {
+    background: #FAF8FD;
+    border: 1px solid #E8DFF3;
+    border-left: 5px solid #7655A5;
+    padding: 22px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    transition: .3s;
+}
+
+.ejercicio:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px #7655A522;
+}
+
+.ejercicio h3 {
+    color: #68458F;
+    margin-bottom: 15px;
+}
+
+.resultado {
+    background: #EFE8F8;
+    padding: 15px;
+    border-radius: 9px;
+    color: #503477;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    text-align: center;
+    color: #897A9C;
+    padding: 20px;
+}
